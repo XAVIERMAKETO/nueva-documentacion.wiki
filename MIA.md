@@ -1,5 +1,4 @@
-![](https://www.google.es/imgres?imgurl=http://www.notishop.net/wp-content/uploads/2017/06/Notishop-deshoping-gadgets-MiaKhalifa.jpg&imgrefurl=http://www.notishop.net/pues-que-payasita-mia-khalifa-golpeo-a-un-fan-por-una-selfie/&h=700&w=700&tbnid=vvTBqmW65CL_xM:&q=MIA+KHALIFA&tbnh=160&tbnw=160&usg=__kYie1z7SgjSzluy12SzsTYy-PvY%3D&vet=1&docid=8apzxJy4j2eQsM&itg=1&sa=X&ved=0ahUKEwii5sjgsLnbAhVOSsAKHYOvDO4Q_B0IjwEwDA)Mia Khalifa (en árabe ميا خليفة) (Beirut, 10 de febrero de 1993) es una ex actriz porno, camgirl5​ y celebridad libanesa.6​
-
+![](https://media.metrolatam.com/2018/01/29/mia-146419eee3e4a57073211f148ce5369f-1200x600.jpg)
 Nacida en Beirut, emigró a los Estados Unidos en el año 2000. Comenzó a actuar como actriz porno en octubre de 2014, pero su popularidad ascendió tan rápidamente que apenas dos meses después de su debut logró superar a Lisa Ann y posicionarse como número uno en la clasificación del reconocido sitio web-porno Pornhub.7​8​ Tras este meteórico ascenso, sus actuaciones generaron polémica en Oriente Medio, sobre todo por un vídeo donde practicaba sexo mientras llevaba puesto un hiyab. Desilusionada con la industria pornográfica, abandonó su carrera meses después de comenzar, a comienzos de 2015. Sin embargo, su gran popularidad continuó en los años posteriores.
 
 Índice 
