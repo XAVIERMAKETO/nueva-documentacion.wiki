@@ -1,4 +1,4 @@
-![](https://media.metrolatam.com/2018/01/29/mia-146419eee3e4a57073211f148ce5369f-1200x600.jpg)
+![](http://www.elpopular.pe/espectaculos/2017-06-12-mia-khalifa-ex-actriz-porno-es-otra-sin-maquillaje-ni-caracteristicos-lentes-fotos)
 Nacida en Beirut, emigró a los Estados Unidos en el año 2000. Comenzó a actuar como actriz porno en octubre de 2014, pero su popularidad ascendió tan rápidamente que apenas dos meses después de su debut logró superar a Lisa Ann y posicionarse como número uno en la clasificación del reconocido sitio web-porno Pornhub.7​8​ Tras este meteórico ascenso, sus actuaciones generaron polémica en Oriente Medio, sobre todo por un vídeo donde practicaba sexo mientras llevaba puesto un hiyab. Desilusionada con la industria pornográfica, abandonó su carrera meses después de comenzar, a comienzos de 2015. Sin embargo, su gran popularidad continuó en los años posteriores.
 
 Índice 
